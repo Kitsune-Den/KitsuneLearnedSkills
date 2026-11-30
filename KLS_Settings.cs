@@ -10,7 +10,8 @@ using HarmonyLib;
 //
 // Before 0.8.0 the pace was picked by uncommenting one preset block inside
 // Config/buffs.xml. Now Settings.xml names a preset (SLOW / MEDIUM / FAST)
-// and can override any single number, and the DLL writes the result into
+// and can override any single number or scale them all with multiplier,
+// and the DLL writes the result into
 // buffKLSPace while the HOST builds buffs.xml:
 //
 //   WorldStaticData.loadSingleXml runs LoadAndPatchConfig (mod patches), then
@@ -33,6 +34,10 @@ public static class KLS_Settings
     // preset: stationtime = seconds of recipe craft time that count as one
     // completion, stationcap = the most completions one craft can count as.
     private static readonly string[] Keys = { "weapon", "tool", "use", "craft", "station", "vehicle", "wire", "loot", "wreck", "harvest", "repair", "stationtime", "stationcap" };
+
+    // The first PaceCount keys are paces (actions per level); the multiplier
+    // scales only those.
+    private const int PaceCount = 11;
 
     private static readonly Dictionary<string, float[]> Presets =
         new Dictionary<string, float[]>(StringComparer.OrdinalIgnoreCase)
@@ -101,8 +106,31 @@ public static class KLS_Settings
                 }
             }
 
-            // Any number set explicitly overrides the preset's value for that source.
+            // multiplier scales every pace of the preset (not stationtime or
+            // stationcap): 2 = twice as slow, 0.5 = twice as fast. A pace never
+            // drops below 1. Numbers set explicitly below are taken as written.
             bool overridden = false;
+            string rawMult = ((string)root.Attribute("multiplier") ?? "").Trim();
+            if (rawMult.Length != 0)
+            {
+                if (float.TryParse(rawMult, NumberStyles.Float, CultureInfo.InvariantCulture, out float mult)
+                    && mult > 0f && !float.IsInfinity(mult))
+                {
+                    if (mult != 1f)
+                    {
+                        for (int i = 0; i < PaceCount; i++)
+                            values[i] = Math.Max(1f, values[i] * mult);
+                        Preset += " x" + Format(mult);
+                    }
+                }
+                else
+                {
+                    Log.Warning("[KitsuneLearnedSkills] " + FileName + ": multiplier=\"" + rawMult
+                        + "\" is not a number above 0; ignoring it.");
+                }
+            }
+
+            // Any number set explicitly overrides the preset's value for that source.
             for (int i = 0; i < Keys.Length; i++)
             {
                 string raw = ((string)root.Attribute(Keys[i]) ?? "").Trim();

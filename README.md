@@ -32,6 +32,12 @@ Each number is actions per +1 level (higher = slower). Any source can be
 overridden on top of a preset, e.g. `<KitsuneLearnedSkills preset="MEDIUM"
 weapon="24" />`.
 
+Want it slower than SLOW, or anywhere in between? `multiplier` scales every
+pace of the preset at once: `<KitsuneLearnedSkills preset="SLOW"
+multiplier="2" />` is twice as slow as SLOW, `multiplier="0.5"` twice as fast.
+It leaves `stationtime` and `stationcap` alone, no pace goes below 1, and any
+number you set yourself is used exactly as written.
+
 A workstation completion is weighed by what was made. The weight is the
 recipe's craft time as the game defines it (before perks and tools speed it
 up) divided by `stationtime`, capped at `stationcap`:
@@ -218,6 +224,11 @@ washers, TVs, computers, lights, water heaters and the like. These are the
 blocks vanilla tags `challenge_elec_parts` or `challenge_mech_parts` (the
 electrical and mechanical parts challenges). The hit that breaks the block
 counts too. Still only below Salvage Tools level 4.
+
+0.18.0: a `multiplier` setting scales every pace at once, so you can go
+slower than SLOW (or anywhere between the presets) without writing out
+eleven numbers. `preset="SLOW" multiplier="2"` is twice the SLOW grind.
+Numbers you set yourself are still used as written. Asked by BarrosHUN.
 
 ## License
 
