@@ -42,6 +42,14 @@
 
 	  <KitsuneLearnedSkills preset="MEDIUM" weapon="24" />
 
+	To make every source slower (or faster) at once, add multiplier. It
+	scales all the paces of the preset: 2 is twice as slow, 3 three times,
+	0.5 twice as fast. It does not change stationtime or stationcap, and
+	numbers you set yourself are used exactly as written. Example: twice
+	as slow as SLOW, but weapons at exactly 20 kills a level:
+
+	  <KitsuneLearnedSkills preset="SLOW" multiplier="2" weapon="20" />
+
 	Multiplayer: only the SERVER's copy of this file counts. It is baked into
 	the config the server sends every player. Restart the server after editing.
 
