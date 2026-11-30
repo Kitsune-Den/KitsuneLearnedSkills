@@ -1,0 +1,21 @@
+Kitsune Learned Skills: Nexus form fields
+
+AI disclosure   Pick the AI-assisted label: the code and the translations were made with AI,
+                and the mod has no AI-generated art, sound or models.
+                Explanation to paste where it asks how AI assisted you (the same words as the
+                description's AI use section):
+                  The code and configs were written with an AI coding assistant (Claude). I
+                  designed the mod, decided how each skill levels and directed the work, and
+                  players' reports on Discord and here shape each update. The level-up
+                  messages are machine translated into 13 languages, using the game's own name
+                  for each skill, and haven't been checked by native speakers yet. There's no
+                  AI art, sound or models in the mod. AI is a tool, and like any tool it still
+                  takes skill to make something good with it.
+                AI media (header and promo art): tick the checkbox only if the page's images,
+                such as the Discord banner, were made or touched up with an AI image tool.
+
+Changelog 0.18.0
+                New multiplier setting in Settings.xml scales every learning pace at once, so
+                you can go slower than SLOW (for example preset="SLOW" multiplier="2") or
+                anywhere between the presets. Numbers you set yourself are still used as
+                written.
