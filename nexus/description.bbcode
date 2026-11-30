@@ -1,0 +1,105 @@
+[center][size=5][b]You've killed four hundred zombies with that pump shotgun and you still can't craft a decent one,[/b][/size]
+[size=4]because the magazines just won't drop. [color=#f59e0b]Make it make sense.[/color][/size][/center]
+
+[center]Kitsune Learned Skills swaps the crafting-skill magazine grind for [b]learn-by-doing[/b].
+You get better at the stuff you actually do.[/center]
+
+[line]
+
+[size=4][color=#f59e0b][b]📈 How you level[/b][/color][/size]
+[list]
+[*][b]Weapons:[/b] kills with a weapon type raise that weapon's crafting skill[/*]
+[*][b]Tools:[/b] block hits and repairs with harvesting, salvage and repair tools[/*]
+[*][b]Food and meds:[/b] eating and using them[/*]
+[*][b]Farming:[/b] harvesting crops, from your farm or growing wild, raises [b]Seeds[/b][/*]
+[*][b]Repairs:[/b] repairing armor raises [b]Armor[/b], repairing batons and junk robots raises [b]Robotics[/b][/*]
+[*][b]Crafting:[/b] every finished craft (backpack or workstation, both count) teaches the skill that unlocks it[/*]
+[*][b]The lines that would otherwise get stuck at level 1[/b] have their own hooks:
+[list]
+[*]workstation queues (yes, the campfire, cooking is how you get to the forge)[/*]
+[*]vehicle repairs and salvaging car, truck and bus wrecks[/*]
+[*]Salvage Tools before you own a wrench: hitting wrecks and appliances with your stone axe counts until level 4[/*]
+[*]wire connections[/*]
+[*]opening fresh loot containers for [b]Backpacks[/b][/*]
+[*]spikes and barbed fence for [b]Traps[/b][/*]
+[*]farm plots for [b]Seeds[/b][/*]
+[*]pipe batons and baton kills for [b]Robotics[/b][/*]
+[/list]
+[/*]
+[/list]
+
+[line]
+
+[size=4][color=#f59e0b][b]🗺️ How to level each skill[/b][/color][/size]
+Every craft also counts toward the skill that unlocks it. Numbers are actions per level on [b]MEDIUM[/b] (the default).
+[list]
+[*][b][color=#b4a7d6]Clubs, Blades, Spears, Sledgehammers, Knuckles, Bows, Handguns, Shotguns, Rifles, Machine Guns, Explosives[/color]:[/b] kills while holding that weapon type (12)[/*]
+[*][b][color=#b4a7d6]Harvesting Tools[/color]:[/b] block hits with an axe, pickaxe, shovel and the like (60)[/*]
+[*][b][color=#b4a7d6]Salvage Tools[/color]:[/b] block hits with a wrench, ratchet or impact driver (60). Below level 4, where the wrench recipe unlocks, hitting vehicle wrecks, appliances, electronics and machinery with a harvesting tool counts too.[/*]
+[*][b][color=#b4a7d6]Repair Tools[/color]:[/b] repairs and finished block upgrades with a stone axe, claw hammer or nailgun (60)[/*]
+[*][b][color=#b4a7d6]Food[/color]:[/b] eating food (6)[/*]
+[*][b][color=#b4a7d6]Medical[/color]:[/b] using medical items (6)[/*]
+[*][b][color=#b4a7d6]Workstations[/color]:[/b] finished workstation crafts, campfire included (8). Longer crafts count for more: a grilled meat is one, a cobblestone barely registers, a pistol counts as three and a half. Cook on a campfire to reach the forge at 4.[/*]
+[*][b][color=#b4a7d6]Vehicles[/color]:[/b] repairing a vehicle with a repair kit (2), salvaging car, truck and bus wrecks with a salvage tool (60), or crafting vehicle parts (6)[/*]
+[*][b][color=#b4a7d6]Electrician[/color]:[/b] wire tool connections (2)[/*]
+[*][b][color=#b4a7d6]Traps[/color]:[/b] crafting wood or iron spikes and barbed fence (6)[/*]
+[*][b][color=#b4a7d6]Seeds[/color]:[/b] harvesting crops, farm or wild (16), or crafting farm plots and the seeds you've unlocked (6)[/*]
+[*][b][color=#b4a7d6]Backpacks[/color]:[/b] opening a loot container for the first time (20). Your own storage never counts. Pack Rat magazines still drop too.[/*]
+[*][b][color=#b4a7d6]Armor[/color]:[/b] crafting or repairing armor (6). Armor magazines still drop too.[/*]
+[*][b][color=#b4a7d6]Robotics[/color]:[/b] kills with batons, the junk sledge or a junk turret (12), or crafting or repairing pipe batons, stun batons and junk robots (6). Robotics magazines still drop too.[/*]
+[/list]
+
+[line]
+
+[size=4][color=#f59e0b][b]📊 See your progress[/b][/color][/size]
+Open the console (F1) and type [font=Courier New][color=#a78bfa]kls[/color][/font]. It lists every crafting skill with its level and how far each source is toward the next one. [font=Courier New][color=#a78bfa]kls work[/color][/font] shows only the skills with "work" in the name. Works in single player and on servers.
+
+[line]
+
+[size=4][color=#f59e0b][b]📖 What it leaves alone[/b][/color][/size]
+[list]
+[*][b]Perk books[/b] are untouched.[/*]
+[*][b]Armor, Robotics and Pack Rat magazines[/b] still drop as a backup path.[/*]
+[*]Every other crafting magazine is pulled from loot and traders, so [i]doing[/i] really is the way up.[/*]
+[/list]
+
+[line]
+
+[size=4][color=#f59e0b][b]⏱️ Pace[/b][/color][/size]
+Pick your speed in [font=Courier New][color=#a78bfa]Settings.xml[/color][/font] in the mod folder:
+<KitsuneLearnedSkills preset="MEDIUM" />
+[list]
+[*][b]SLOW[/b] is roughly double the vanilla grind[/*]
+[*][b]MEDIUM[/b] sits in between and is the default[/*]
+[*][b]FAST[/b] is roughly half the vanilla grind[/*]
+[/list]
+[b]Want an even longer grind?[/b] [color=#9ca3af](new in 0.18.0)[/color] Add [font=Courier New][color=#a78bfa]multiplier[/color][/font] and every pace of the preset scales at once. This is twice as slow as SLOW:
+<KitsuneLearnedSkills preset="SLOW" multiplier="2" />
+Use 3 for three times as slow, 1.5 for a little slower, or 0.5 for twice as fast.
+
+Want to tune one thing? Override any single source on top of a preset: [font=Courier New][color=#a78bfa]weapon[/color][/font], [font=Courier New][color=#a78bfa]tool[/color][/font], [font=Courier New][color=#a78bfa]use[/color][/font], [font=Courier New][color=#a78bfa]craft[/color][/font], [font=Courier New][color=#a78bfa]station[/color][/font], [font=Courier New][color=#a78bfa]vehicle[/color][/font], [font=Courier New][color=#a78bfa]wire[/color][/font], [font=Courier New][color=#a78bfa]loot[/color][/font], [font=Courier New][color=#a78bfa]wreck[/color][/font], [font=Courier New][color=#a78bfa]harvest[/color][/font] or [font=Courier New][color=#a78bfa]repair[/color][/font]. Each number is how many of that action earn a level, and a number you set yourself is used exactly as written, even with a multiplier. For MEDIUM with weapons levelling half as fast:
+<KitsuneLearnedSkills preset="MEDIUM" weapon="24" />
+[list]
+[*][b]Servers:[/b] only the server's file counts, and it applies to every player. Restart the server after editing.[/*]
+[*][b]Single player:[/b] takes effect the next time you load a world.[/*]
+[*]Characters keep the levels and progress they already have when you change the pace.[/*]
+[/list]
+[color=#9ca3af]Coming from 0.14 or older? The default changed from SLOW to MEDIUM in 0.15.0. To stay on SLOW, keep your own Settings.xml or set preset="SLOW".[/color]
+[color=#9ca3af]Coming from 0.7.x? The presets used to live in Config/buffs.xml. If you'd switched one there, set it in Settings.xml instead, because buffs.xml doesn't control the pace anymore.[/color]
+
+[line]
+
+[size=4][color=#f59e0b][b]📦 Requirements[/b][/color][/size]
+[list]
+[*][b]7 Days to Die V3.3[/b] [color=#9ca3af](on V3.0 to V3.2, use 0.7.0)[/color][/*]
+[*]Install on the [b]server and every client[/b][/*]
+[*][b]EAC off[/b] (it ships a DLL)[/*]
+[/list]
+[color=#9ca3af]Existing characters pick up their progress on next login.[/color]
+
+[line]
+
+[size=4][color=#f59e0b][b]🦊 Pairs well with[/b][/color][/size]
+[b][url=https://www.nexusmods.com/7daystodie/mods/13082]Kitsune Shared Magazines[/url][/b], if your group wants perk books, schematics and the magazines that still drop shared across the party.
+
+[center][url=https://kitsuneden.net/discord][img]https://staticdelivery.nexusmods.com/mods/1059/images/10059/10059-1791719130-1696820202.jpg[/img][/url][/center]
