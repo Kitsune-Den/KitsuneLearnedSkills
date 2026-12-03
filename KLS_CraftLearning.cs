@@ -148,7 +148,7 @@ public class KLS_GiveExpCraftPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] craft-to-learn (workstation) failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] craft-to-learn (workstation) failed: " + ex);
         }
     }
 }
@@ -188,7 +188,7 @@ public class KLS_RecipeStackCraftPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] craft-to-learn (backpack) failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] craft-to-learn (backpack) failed: " + ex);
         }
     }
 }
@@ -211,7 +211,7 @@ public class KLS_VehicleRepairPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] repair-to-learn failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] repair-to-learn failed: " + ex);
         }
     }
 }
@@ -234,7 +234,7 @@ public class KLS_WireToolPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] wire-to-learn failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] wire-to-learn failed: " + ex);
         }
     }
 }
@@ -257,7 +257,7 @@ public class KLS_LootOpenPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] loot-to-learn failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] loot-to-learn failed: " + ex);
         }
     }
 }
@@ -286,7 +286,7 @@ public class KLS_HarvestPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] harvest-to-learn check failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] harvest-to-learn check failed: " + ex);
         }
     }
 
@@ -301,7 +301,7 @@ public class KLS_HarvestPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] harvest-to-learn failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] harvest-to-learn failed: " + ex);
         }
     }
 }
@@ -331,7 +331,7 @@ public class KLS_ItemRepairPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] repair-to-learn failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] repair-to-learn failed: " + ex);
         }
     }
 }
@@ -359,7 +359,7 @@ public class KLS_RoboticsKillPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] robotics kill-to-learn failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] robotics kill-to-learn failed: " + ex);
         }
     }
 }
@@ -391,7 +391,7 @@ public class KLS_LearnLevelPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] learn-by-using level-up failed, falling back to vanilla: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] learn-by-using level-up failed, falling back to vanilla: " + ex);
             return true;
         }
     }
@@ -800,7 +800,7 @@ public class KLS_ConsoleCmdProgress : ConsoleCmdAbstract
         catch (Exception ex)
         {
             console.Output("[KitsuneLearnedSkills] kls failed: " + ex.Message);
-            Log.Error("[KitsuneLearnedSkills] kls command failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] kls command failed: " + ex);
         }
     }
 

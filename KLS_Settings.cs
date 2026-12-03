@@ -224,7 +224,7 @@ public class KLS_BuffsXmlPacePatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneLearnedSkills] applying " + KLS_Settings.FileName + " to buffs.xml failed: " + ex);
+            KLog.Error("[KitsuneLearnedSkills] applying " + KLS_Settings.FileName + " to buffs.xml failed: " + ex);
         }
     }
 }
